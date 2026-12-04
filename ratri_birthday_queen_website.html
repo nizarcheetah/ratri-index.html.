@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#100a18">
+<title>For My Beloved Queen, Ratri</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=UnifrakturMaguntia&display=swap');
+:root{--bg:#100a18;--panel:#1c1228;--gold:#c9a96e;--ivory:#f5ecdf;--lav:#d2b4ef;--purple:#8156a6}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;color:var(--ivory);font-family:'Cormorant Garamond',serif;background:radial-gradient(ellipse at 50% 5%,#3a214c 0,#1b1027 38%,#0b0810 100%);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.15;background-image:radial-gradient(#e8d8ff .7px,transparent .8px);background-size:36px 36px}
+.ambient{position:fixed;inset:0;pointer-events:none;overflow:hidden}
+.moon{position:absolute;right:8%;top:8%;width:155px;height:155px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff8ed,#d9c5e9 48%,#987aa9 75%,transparent 76%);opacity:.18;box-shadow:0 0 80px 30px #a47cc7}
+.star{position:absolute;width:3px;height:3px;border-radius:50%;background:#f1ddff;box-shadow:0 0 12px 3px #bd8ce8;animation:twinkle 2.8s infinite alternate}
+@keyframes twinkle{to{opacity:.18;transform:scale(.6)}}
+main{position:relative;z-index:1;max-width:900px;margin:auto;padding:30px 16px 55px}
+.panel{position:relative;border:1px solid #c9a96e88;background:linear-gradient(145deg,#21142feF,#0d0914f5);box-shadow:0 25px 90px #000b,inset 0 0 65px #8b5bad16;padding:clamp(24px,5vw,55px);border-radius:3px}
+.panel:before,.panel:after{content:"✦";position:absolute;top:12px;color:var(--gold);font-size:22px}.panel:before{left:14px}.panel:after{right:14px}
+.corner{position:absolute;width:38px;height:38px;border-color:var(--gold);opacity:.8}.tl{top:8px;left:8px;border-top:1px solid;border-left:1px solid}.tr{top:8px;right:8px;border-top:1px solid;border-right:1px solid}.bl{bottom:8px;left:8px;border-bottom:1px solid;border-left:1px solid}.br{bottom:8px;right:8px;border-bottom:1px solid;border-right:1px solid}
+.cover{text-align:center;min-height:75vh;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.crown{font-size:54px;color:var(--gold);text-shadow:0 0 25px #bd8ce8;margin-bottom:16px}
+.eyebrow{font:11px Cinzel,serif;letter-spacing:.3em;text-transform:uppercase;color:var(--lav)}
+h1{font:clamp(39px,8vw,74px) 'UnifrakturMaguntia',serif;line-height:1.12;color:#f5e9d9;text-shadow:0 3px #69497d,0 0 28px #a77bc9aa;margin:18px 0 10px}
+.cover h2{font:clamp(13px,3vw,18px) Cinzel,serif;letter-spacing:.22em;color:var(--gold);font-weight:400;margin:0}
+.rule{display:flex;align-items:center;justify-content:center;gap:14px;color:var(--gold);margin:28px 0;font-size:19px}.rule:before,.rule:after{content:"";width:85px;height:1px;background:linear-gradient(90deg,transparent,var(--gold))}
+.cover p{font-size:22px;font-style:italic;color:#d9c9e5;max-width:490px;line-height:1.5;margin:0 auto 32px}
+.open-btn{appearance:none;border:1px solid var(--gold);background:linear-gradient(135deg,#4a2d63,#21142e);color:#fff0d9;padding:16px 24px;font:600 12px Cinzel,serif;letter-spacing:.16em;cursor:pointer;box-shadow:0 0 25px #8b5bad55,inset 0 0 16px #b88bd522;transition:.25s}
+.open-btn:hover{transform:translateY(-3px);box-shadow:0 0 32px #b78ce888}
+.hint{font:10px Cinzel,serif;letter-spacing:.16em;color:#a995b5;margin-top:18px}
+#letter{display:none;animation:reveal .9s ease both}
+#letter.show{display:block}
+@keyframes reveal{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
+.letter-head{text-align:center}
+.letter-head .crown{font-size:35px;margin:0 0 8px}
+.letter-head .eyebrow{letter-spacing:.24em}
+.letter-head h2{font:clamp(29px,6vw,48px) 'UnifrakturMaguntia',serif;margin:12px 0 5px}
+.letter-head .sub{font:12px Cinzel,serif;letter-spacing:.2em;color:var(--gold)}
+.address{text-align:center;font:clamp(12px,2.5vw,15px) Cinzel,serif;letter-spacing:.12em;line-height:2.1;margin:24px 0;color:#f0e6f3}
+.address span{color:var(--gold);margin-right:8px}
+.dedication{text-align:center;max-width:640px;margin:0 auto 30px;font-size:clamp(19px,3vw,23px);font-style:italic;line-height:1.55;color:#dfd0e9}
+.letter{max-width:690px;margin:auto;font-size:clamp(19px,3vw,22px);line-height:1.65;color:#eee5f0;overflow-wrap:anywhere}
+.letter p{margin:0 0 22px}
+.letter .shout{text-align:center;font:700 clamp(20px,4vw,29px)/1.5 Cinzel,serif;color:#f0d8ff;text-shadow:0 0 20px #a66bd1;margin:34px 0 25px}
+.letter .note{font-size:18px;color:#cbb5df;border-top:1px solid #a987c344;padding-top:18px;margin-top:28px}
+.signature{text-align:center;color:var(--gold);font-size:22px;font-style:italic;margin-top:38px}
+.seal{width:68px;height:68px;border:1px solid #b99bce;border-radius:50%;display:grid;place-items:center;margin:17px auto 0;color:#d5b9f1;font-size:30px;box-shadow:0 0 24px #a36bc955,inset 0 0 18px #a36bc933}
+.footer{text-align:center;color:#9d8aa9;font:10px Cinzel,serif;letter-spacing:.18em;margin-top:25px}
+@media(max-width:560px){main{padding:14px 10px 35px}.panel{padding:28px 18px}.moon{width:105px;height:105px}.cover{min-height:78vh}.letter .shout{font-size:20px}.address{letter-spacing:.06em}}
+</style>
+</head>
+<body>
+<div class="ambient" aria-hidden="true"><div class="moon"></div>
+<i class="star" style="top:12%;left:14%"></i><i class="star" style="top:22%;left:83%;animation-delay:1s"></i><i class="star" style="top:43%;left:8%;animation-delay:1.8s"></i><i class="star" style="top:61%;left:91%;animation-delay:.5s"></i><i class="star" style="top:78%;left:17%;animation-delay:2.2s"></i><i class="star" style="top:88%;left:76%;animation-delay:1.3s"></i>
+</div>
+<main>
+<section class="panel">
+<span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+<div id="cover" class="cover">
+  <div class="crown">♛</div>
+  <div class="eyebrow">A royal celebration · A letter from the heart</div>
+  <h1>For My Beloved Queen</h1>
+  <h2>RATRI</h2>
+  <div class="rule">❦</div>
+  <p>A little something for the most precious soul in my kingdom.</p>
+  <button class="open-btn" id="openLetter" type="button">✦ &nbsp; CLICK TO READ YOUR LETTER &nbsp; ✦</button>
+  <div class="hint">A LETTER SEALED WITH LOVE</div>
+</div>
+<div id="letter">
+  <header class="letter-head">
+    <div class="crown">♛ ✦ ♛</div>
+    <div class="eyebrow">A birthday tribute</div>
+    <h2>To My Beloved Queen</h2>
+    <div class="sub">A LETTER FROM THE HEART</div>
+  </header>
+  <div class="rule">❦</div>
+  <div class="address">
+    <div><span>•</span>To Her Majesty,</div>
+    <div><span>•</span>My Beloved Queen,</div>
+    <div><span>•</span>My SWEETHEART, Ratri.</div>
+  </div>
+  <p class="dedication">On this blessed day, the heavens celebrate the birth of a soul so precious, whose presence brings warmth to a heart that has found its home.</p>
+  <div class="rule">✧</div>
+  <article class="letter">
+    <p class="shout">HUWAAAPPYYY BEEESDAAAYYYY ISTRI CANTIK DAN SHOLEHAHKU LAYAKNYA BIDADARIIIII~ 🔥🎉🎂🥳🎈🎈🎈</p>
+    <p>Selamat bertambah usia yaaa Cantiikkk, semoga di tahun ini dan yang akan datang, ayang bakal selalu diberikan kebahagiaan, kesehatan, kebaikan, kelancaran dalam melakukan segala hal, dan dijauhkan dari hal apapun ituuu 😘😘😘😘😘😘😘😘😘😘😘😘😘😘😘😘😘😘😘😘😘😘😘😘😘😘😘😘😘😘😘😘😘😘</p>
+    <p>Terimakasih yaa sudah jadi Ibu dari anakku Fadhill yang hebat. Terimakasih sudah jadi Pasanganku yang luar biasa sabar dan selalu support sayaa.... Terimakasih juga sudah jadi anak yang hebat dan bisa membanggakan orang tua, adek, dan saudara-saudaranya 🤗🤗🤗🤗🤗🤗🤗🤗🤗🤗🤗🤗🤗🤗🤗🤗🤗🤗🤗🤗🤗🤗🤗🤗🤗🤗🤗🤗🤗🤗🤗🤗🤗🤗🤗🤗🤗🤗🤗🤗🤗</p>
+    <p>Maaf yaa jika aku belum bisa jadi pasangan yang sempurna untuk ayang saat ini, tapi aku selalu berusaha untuk bisa bikin ayang happy terusss.</p>
+    <p>Kamu Bidadariku dan tempat pulang ku yang nyaman disaat aku mengalami hari-hari beratku. Semoga jika kita berjodoh, kita bisa disegerakan menikah dan urusan ayang dengan ayahnya Abang dimudahkan yaaa</p>
+    <p>Sekali lagi, selamat bertambah usia yaaa sayangkuuu, love u banyak banyaaaaakkk muuaahhh..... muuuuaaahh..... muuaaahhh...... 😘🤗😘🤗😘🤗😘🤗😘🤗😘🤗😘🤗😘🤗😘🤗😘🤗😘🤗😘🤗😘🤗😘🤗😘🤗😘🤗😘🤗😘🤗😘🤗😘🤗😘🤗😘🤗😘🤗😘🤗😘🤗😘🤗😘🤗😘🤗</p>
+    <p class="note">Nb: jangan nakal ya di sana &amp; dijaga sholatnya yaa Cantiikk 🫶🫶🫶</p>
+  </article>
+  <div class="signature">With all my love, always</div>
+  <div class="seal">♛</div>
+</div>
+</section>
+<div class="footer">SEALED WITH LOVE · FOR MY BELOVED QUEEN</div>
+</main>
+<script>
+document.getElementById('openLetter').addEventListener('click',function(){
+  document.getElementById('cover').style.display='none';
+  const letter=document.getElementById('letter');
+  letter.classList.add('show');
+  window.scrollTo({top:0,behavior:'smooth'});
+});
+</script>
+</body>
+</html>
